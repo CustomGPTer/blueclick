@@ -1,5 +1,9 @@
-BlueClick 1.0.1 ties the app into TorusApps.com.
+BlueClick 1.0.2.
 
-- Settings > About: Check for updates and Website open torusapps.com/blueclick/, More apps opens torusapps.com, plus new Privacy policy (torusapps.com/privacy/) and Email (hello@torusapps.com) buttons. BlueClick itself still never goes online.
+- Steadier connections. Safer reconnecting after a dropped link, clearer pairing errors, and keystrokes never go to the wrong device.
+- Your presets, remaps and custom buttons are kept when you pair again.
+- A number pad, TV channel, colour and source buttons, more keyboard layouts and presentation profiles for each app.
+- Game controller remapping, sensitivity, dead zones and left-handed controls.
+- Diagnostics, a device test and open-source licences in Settings. Still no internet permission.
 
 Installs over the earlier version and keeps everything.
