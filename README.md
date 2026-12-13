@@ -12,6 +12,34 @@
 
 BlueClick turns your phone into a TV remote, trackpad, keyboard, slide clicker, camera shutter, media keys or gamepad for TVs, computers, tablets and phones that accept a Bluetooth keyboard, with a preset for each and your own buttons and macros. Bluetooth only, with no internet permission.
 
+### Remotes for everything
+
+- **TV remote:** D-pad, OK, home, back, menu, channel, volume, mute, search and media keys, a number pad and colour and source buttons, for Android TV, Google TV, Fire TV and other TVs that accept Bluetooth.
+- **Trackpad and air mouse:** A full trackpad with tap, two-finger scroll, right-click and drag, or point the phone and move it like a laser to steer the pointer.
+- **Keyboard and voice typing:** A full keyboard with UK, US and Mac layouts, shortcuts, and voice typing turned into text on the phone itself.
+- **Gamepad:** A twin-stick controller with a D-pad, face buttons and shoulder buttons. Remap the buttons, set sensitivity and dead zones, or switch to left-handed.
+
+### Talks and photos
+
+- **Slide clicker:** Next and back, start show, from here and end, a talk timer, black or white screen and a laser pointer, for PowerPoint, Keynote and Google Slides.
+- **Volume buttons, screen locked:** While connected, the phone's own volume buttons move the slides or take the photo, even with the screen off.
+- **Camera shutter:** Take photos on an iPad, tablet or another phone from across the room: single shots, bursts and time-lapse, with a 3 or 10 second timer.
+- **Your own music:** The Phone audio preset controls music and video on your own phone, through whatever headphones or speaker it is playing.
+
+### Make it yours
+
+- **My buttons:** Add your own buttons for each device: any key, shortcut or media key, or a whole macro.
+- **Macros:** Chain keys, typed text, media keys and pauses, and run them from one button. Examples are built in to start from.
+- **Reprogram any button:** Change what any button on a remote sends, for one device only.
+- **Widgets and quick tile:** A clicker widget and a controls widget on your home screen, a quick settings tile, and controls in the notification.
+
+### Easy to use
+
+- **Many devices:** Save as many devices as you like, each with its own preset, layout and buttons, and switch from the top bar. Your settings stay when you pair again, and keystrokes never go to the wrong device.
+- **One-handed and left-handed:** Shrink the remote towards your thumb, swap sides for your left hand, or make the buttons bigger.
+- **Feel and look:** Dark and light themes, button vibration you can turn down, reduced motion, and screen-reader labels throughout.
+- **Backup to a file:** Save your devices, buttons, macros and settings to a file and restore them on a new phone.
+
 ## Download the BlueClick APK
 
 - **Official download:** [torusapps.com/blueclick](https://torusapps.com/blueclick/), with the app's screens, release notes and privacy X-ray.
