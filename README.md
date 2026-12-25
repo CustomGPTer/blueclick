@@ -39,6 +39,7 @@ BlueClick turns your phone into a TV remote, trackpad, keyboard, slide clicker, 
 - **One-handed and left-handed:** Shrink the remote towards your thumb, swap sides for your left hand, or make the buttons bigger.
 - **Feel and look:** Dark and light themes, button vibration you can turn down, reduced motion, and screen-reader labels throughout.
 - **Backup to a file:** Save your devices, buttons, macros and settings to a file and restore them on a new phone.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Look > Language.
 
 ## Download the BlueClick APK
 
